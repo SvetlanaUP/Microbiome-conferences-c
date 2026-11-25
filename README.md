@@ -49,6 +49,8 @@ and I wrote about the roles of [Twitter in my academic life](http://big-data-bio
 
 *Conference*: December 2-4 [Genome Informatics](https://coursesandconferences.wellcomeconnectingscience.org/event/genome-informatics-20261202/) by Wellcome Genome Campus.
 
+*Webinar*: December 2 [FEMS Journals Webinar: World Soil Day](https://us02web.zoom.us/webinar/register/8017932795271/WN_c8X_6YF9TyScW_pFCnjUsg#/registration)
+
 # November
 
 🌐 *Conference*: November 24 [Microbiome Virtual International Conference #MVIF](https://www.microbiome-vif.org/)
