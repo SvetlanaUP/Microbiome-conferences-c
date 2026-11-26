@@ -53,6 +53,8 @@ and I wrote about the roles of [Twitter in my academic life](http://big-data-bio
 
 # November
 
+*Webinar*: November 26 TARGetAMR network webinar series: [Application of bioinformatics for AMR surveillance in the national public health organisation](https://www.targetamr.org.uk/hdrevents/targetamr-november-2026-monthly-webinar-online-webinar-26-nov-26/)
+
 🌐 *Conference*: November 24 [Microbiome Virtual International Conference #MVIF](https://www.microbiome-vif.org/)
 
 Symposium: November 18 [2026 Pride in Microbiology symposium](https://docs.google.com/forms/d/e/1FAIpQLSdu9Z5HWereMgSHnIr5fHHn8W-df0fc0iLUiHVstOar-6s4wA/viewform) Program: https://bsky.app/profile/prideinmicro.bsky.social/post/3n27ybqhxek2s
