@@ -23,6 +23,10 @@ and I wrote about the roles of [Twitter in my academic life](http://big-data-bio
 
 ## 2027
 
+# February
+
+*Conference*: 26-27 February [The 12th Annual Beyond Sciences Initiative (BSI) Conference](https://www.beyondsciences.org/conference2027/)
+
 # January
 
 *Symposium*: January 14 [Gut–X Axis Interactions Symposium](https://www.eventbrite.com/e/gutx-axis-interactions-symposium-tickets-2002575310662) by UCSF Benioff Center for Microbiome Medicine.
